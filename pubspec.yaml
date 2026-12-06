@@ -1,10 +1,10 @@
 name: hz_loading_screen
 description: A customizable and easy-to-use Flutter package for displaying overlay loading screens that can be accessed from anywhere in your app. Perfect for network requests, file operations, and time-consuming tasks.
 version: 0.0.1
-homepage: https://github.com/hassan171/hz_loading_screen
-repository: https://github.com/hassan171/hz_loading_screen
-issue_tracker: https://github.com/hassan171/hz_loading_screen/issues
-documentation: https://github.com/hassan171/hz_loading_screen#readme
+homepage: https://github.com/hassanzarif181/hz_loading_screen
+repository: https://github.com/hassanzarif181/hz_loading_screen
+issue_tracker: https://github.com/hassanzarif181/hz_loading_screen/issues
+documentation: https://github.com/hassanzarif181/hz_loading_screen#readme
 
 environment:
   sdk: ">=3.5.4 <4.0.0"
